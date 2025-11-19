@@ -1,23 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+// Import the exercise you want to display
+import Time from "./exercises/ex1";
+import App2 from "./exercises/ex2";
+import UserList from "./exercises/ex3";
+import App3 from "./context/UserContext";
+
+// import Ex3 from "./exercises/Ex3";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Time />
+      <App2 /> 
+      <UserList />
+      {/* <Ex3 /> */}
+      <App3/>
     </div>
   );
 }
